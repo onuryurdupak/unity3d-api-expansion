@@ -6,3 +6,6 @@ API Expansion/UserSettings/
 API Expansion/Temp/
 API Expansion/obj/
 API Expansion/.vscode/
+API Expansion/*.csproj
+API Expansion/*.sln
+API Expansion/*.slnx

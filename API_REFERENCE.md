@@ -184,6 +184,8 @@ public struct EventData<T>
 
 `public static T[] FindAll<T>(this T[] array, Predicate<T> match)`
 
+`public static void ForEach<T>(this T[] array, Action<T> action)`
+
 ### ColorExtensions
 
 `public static Color MultiplyExceptAlpha(this Color sourceColor, float multiplier)`
