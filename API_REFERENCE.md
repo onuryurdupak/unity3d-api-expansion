@@ -283,3 +283,14 @@ Makes `Vector3`, `Vector2` and `Quaternion` modifications easier by allowing you
 ### TransformEditor
 
 `R` button next to `Position`, `Rotation` and `Scale` fields of `Transform` to quickly reset them.
+
+### AssignNumberedNames
+
+Adds `GameObject/Assign numbered names` to the Hierarchy context menu and the main `GameObject` menu.
+
+Renames every immediate child of the selected GameObject to `{base} {n}`, where `{base}` is the first child's current name taken verbatim (nothing is stripped) and `{n}` runs from `1` in Hierarchy order. Child types and existing names don't matter; all immediate children are renamed. For example, a first child named `Enemy 3` yields `Enemy 3 1`, `Enemy 3 2`, ...
+
+- A confirmation dialog shows the resulting name range before anything is renamed.
+- Multiple selected parents are each processed independently with their own base name.
+- The whole operation is a single Undo step.
+- The menu item is disabled unless at least one selected scene object has children.

@@ -2,7 +2,7 @@
 
 #### DESCRIPTION:
 
-A collection of small, self-contained utilities that fill in gaps in Unity's built-in engine API; execution control helpers, read-only and observable collections, Inspector tooling, and extension methods for common types like `Vector2`, `Vector3`, `Quaternion` and `Color`.
+A collection of small, self-contained utilities that fill in gaps in Unity's built-in engine API; execution control helpers, read-only and observable collections, Inspector and Hierarchy tooling, and extension methods for common types like `Vector2`, `Vector3`, `Quaternion` and `Color`.
 
 #### FEATURES:
 
@@ -34,6 +34,10 @@ Extends the built-in Transform inspector with a small `R` button next to Positio
 **[ReadOnly] attribute**
 
 Mark a field `[ReadOnly]` to have it shown, but disabled, in the Inspector.
+
+**Assign numbered names**
+
+Right-click a GameObject in the Hierarchy and choose `Assign numbered names` to rename all of its immediate children in sequence. The first child's name is used as-is as the base, so children of a parent whose first child is `Enemy` become `Enemy 1`, `Enemy 2`, `Enemy 3`... in Hierarchy order. Handy for cleaning up the `Enemy (1)`, `Enemy (2)` names Unity gives duplicated objects.
 
 **Extension methods**
 
