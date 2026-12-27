@@ -1,3 +1,4 @@
+#if UNITY_EDITOR
 using UnityEditor;
 using UnityEngine;
 
@@ -37,3 +38,4 @@ public class RangeDrawer : PropertyDrawer
         EditorGUI.EndProperty();
     }
 }
+#endif

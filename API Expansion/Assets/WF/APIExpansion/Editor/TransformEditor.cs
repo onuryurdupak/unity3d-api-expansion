@@ -1,3 +1,4 @@
+#if UNITY_EDITOR
 using System;
 using UnityEditor;
 using UnityEngine;
@@ -81,3 +82,4 @@ public class TransformEditor : Editor
         GUILayout.Space(EditorGUIUtility.standardVerticalSpacing);
     }
 }
+#endif
